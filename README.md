@@ -34,6 +34,7 @@
 | [**audio-analysis**](https://github.com/sayshirak/audio-analysis) | AI 录音解析：转写、说话人区分、导读与思维导图生成 |
 | [**investment-community-radar**](https://github.com/sayshirak/investment-community-radar) | 投资社区热点抓取 |
 | [**xfollowing**](https://github.com/sayshirak/xfollowing) | 帮助用户在X.com (Twitter)上关注、回关、取关粉丝 |
+| [**净听**](https://github.com/sayshirak/NeatAudio) | 一款面向 Android 8.0 及以上设备的纯离线、高音质本地音乐播放器。|
 
 ---
 
